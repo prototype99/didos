@@ -26,7 +26,7 @@ COMMON_DEPEND="
 	media-libs/freetype:2=
 	media-libs/libva:=[X]
 	media-libs/mesa:=[egl(+)]
-	gles2-only? ( media-libs/mesa[gles2] )
+	gles2-only? ( media-libs/mesa[opengl] )
 	x11-libs/cairo:=[X]
 	x11-libs/libXcursor:=
 	x11-libs/libXrandr:=
@@ -37,7 +37,7 @@ COMMON_DEPEND="
 		virtual/jack
 		media-libs/soxr
 	)
-	pulseaudio? ( media-sound/pulseaudio )
+	pulseaudio? ( media-libs/libpulse )
 	libressl? ( dev-libs/libressl:0= )
 	!libressl? ( dev-libs/openssl:0= )
 	v4l? ( media-libs/libv4l:0= )
